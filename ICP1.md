@@ -35,3 +35,8 @@ Committing and Pushing
 
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/push.JPG)
 
+Updated GitHub Repo with directories
+
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/repo1.JPG)
+
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/repo2.JPG)

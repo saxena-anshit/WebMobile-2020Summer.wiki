@@ -40,3 +40,7 @@ Updated GitHub Repo with directories
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/repo1.JPG)
 
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/repo2.JPG)
+
+## Branching in the Video
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3180b62c-08fc-4b49-99e8-abd50153fab4

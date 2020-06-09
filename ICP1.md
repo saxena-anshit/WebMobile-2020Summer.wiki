@@ -19,11 +19,11 @@ WebStorm Installed on the system
 
 Here is the code for the simple page.
 
-![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/WebStormProject.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/code.JPG)
 
 Output
 
-![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/HelloWorld.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP1/Screenshots/output.JPG)
 
 Creating the repo
 

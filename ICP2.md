@@ -26,6 +26,6 @@ Creating a 'cube-shaped color grid' using HTML div, span elements and CSS elemen
 ### Task 2
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP2/Screenshots/csstask.JPG)
 ### Task 3
-![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP2/Screenshots/task31.JPG)
-![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP2/Screenshots/task32.JPG)
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP2/Screenshots/task3.JPG)
+
+# Code explanation and process of completing tasks in the video.

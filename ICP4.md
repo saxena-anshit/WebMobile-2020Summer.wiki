@@ -1,0 +1,17 @@
+# Introduction
+This ICP is to learn the javascript and jquery
+# Objectives
+## Task 1
+Hovering over an image should display it on a different HTML element.
+## Task 2
+Create an app which makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by user name
+# Implementation
+## Task 1
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/hover1.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/hover2.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/hover3.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/hover4.JPG)
+## Task 2
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git1.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git2.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git3.JPG)

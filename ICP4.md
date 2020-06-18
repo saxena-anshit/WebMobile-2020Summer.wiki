@@ -13,5 +13,5 @@ Create an app which makes the call to the GitHub API (https://api.github.com/) a
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/hover4.JPG)
 ## Task 2
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git1.JPG)
-![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git2.JPG)
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git%202.JPG)
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Web/Documentation/ICP4/screenshots/git3.JPG)

@@ -1,4 +1,3 @@
-# ICP8
 # Objectives 
 
 Understand the source code

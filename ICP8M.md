@@ -11,8 +11,9 @@ Today's ICP was related to android studio and creating our first basic android a
 ## Implementation
 1. Internet permission was suggested to be enabled for future social logins in AndroidManifest.xml using the below line:
 `<uses-permission android:name="android.permission.INTERNET"/>`
+
 ![]()
-2. Created login screen and the mainActivity and created another activity for welcome screen
+2. Created login screen and the main activity and created another activity for the welcome screen
 ### Login Screen
 ![]()
 ### Login Screen - Entering the wrong username or password

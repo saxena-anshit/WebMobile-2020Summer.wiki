@@ -10,10 +10,7 @@ Today's ICP was related to android studio and creating our first basic android a
 * When clicking on the "Logout" button, the screen should navigate to login screen.
 ## Implementation
 1. Internet permission was suggested to be enabled for future social logins in AndroidManifest.xml using the below line:
-
-
- <uses-permission android:name="android.permission.INTERNET"/>
-
+`<uses-permission android:name="android.permission.INTERNET"/>`
 ![]()
 2. Created login screen and the mainActivity and created another activity for welcome screen
 ### Login Screen

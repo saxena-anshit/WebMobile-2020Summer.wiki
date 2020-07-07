@@ -20,3 +20,5 @@ Today's ICP was related to android studio and creating our first basic android a
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/3.JPG)
 ### Login Screen - Successfully logging out
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/4.JPG)
+
+### Video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f97288c7-60af-4fa4-87ef-abf1014ffd14

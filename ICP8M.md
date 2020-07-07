@@ -11,14 +11,12 @@ Today's ICP was related to android studio and creating our first basic android a
 ## Implementation
 1. Internet permission was suggested to be enabled for future social logins in AndroidManifest.xml using the below line:
 `<uses-permission android:name="android.permission.INTERNET"/>`
-
-![]()
 2. Created login screen and the main activity and created another activity for the welcome screen
 ### Login Screen
-![]()
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/1.JPG)
 ### Login Screen - Entering the wrong username or password
-![]()
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/2.JPG)
 ### Welcome Screen - Successfully logging in
-![]()
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/3.JPG)
 ### Login Screen - Successfully logging out
-![]()
+![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP8/4.JPG)

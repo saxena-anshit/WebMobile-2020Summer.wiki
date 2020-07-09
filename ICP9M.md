@@ -19,5 +19,7 @@ This ICP was focused on how to create layouts, views, and intents using android 
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP9/3.JPG)
 ### Summary
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP9/4.JPG)
-## Order
+### Order
 ![](https://github.com/saxena-anshit/WebMobile-2020Summer/blob/master/Mobile/Documentation/ICP9/6.JPG)
+
+### Video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=08fcc019-6cd7-4c2e-b594-abf30132e75c
